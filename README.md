@@ -1,1 +1,1 @@
-# Analyzing-Different-Supply-Chain-Problems
+# Analyzing-Different-Supply-Chain-Problems: Determined supply chain for products. • Identified appropriate inventory strategy. • Identified relevant forecasting model. • Categorized spare parts into different categories using ABC analysis. • Compared performance of 2 companies using SCM techniques. Prepared Forecast Sheet for an international airport regarding their domestic and international passenger traffic. • Evaluated required inventory to be ordered for a sports shop manager and estimated the total cost for EOQ
